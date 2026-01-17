@@ -1,0 +1,24 @@
+body {
+    font-family: Segoe UI;
+    background: linear-gradient(to right,#8360c3,#2ebf91);
+}
+
+.card {
+    width: 380px;
+    margin: 50px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.info {
+    background:#e8f5e9;
+    padding:8px;
+    border-radius:6px;
+}
+
+input, select, button {
+    width:100%;
+    padding:8px;
+    margin-top:8px;
+}
